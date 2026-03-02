@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FM Fire Safety Solution</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+}
+
+header{
+background:#c40000;
+color:white;
+padding:15px;
+text-align:center;
+font-size:22px;
+font-weight:bold;
+}
+
+nav{
+background:#ffcc00;
+text-align:center;
+padding:10px;
+}
+
+nav a{
+text-decoration:none;
+color:black;
+margin:15px;
+font-weight:bold;
+}
+
+.hero{
+background:#333;
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+button{
+background:#ffcc00;
+border:none;
+padding:10px 20px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.section{
+padding:40px 20px;
+text-align:center;
+}
+
+.services{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.card{
+width:280px;
+background:#fff5cc;
+margin:15px;
+padding:15px;
+border-radius:8px;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+.card h3{
+color:#c40000;
+}
+
+.projects{
+background:#ffe6e6;
+padding:40px 20px;
+text-align:center;
+}
+
+.contact{
+background:#f2f2f2;
+padding:40px 20px;
+text-align:center;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px;
+border-radius:50%;
+text-decoration:none;
+font-size:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+FM FIRE SAFETY SOLUTION
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+<h1>Professional Fire Protection Services</h1>
+<p>Fire Alarm | Fire Sprinkler | Fire Hydrant | Gas Suppression | Fire Extinguisher</p>
+<br>
+<button onclick="window.location.href='tel:9315670352'">Call Now</button>
+</div>
+
+<div class="section" id="services">
+<h2>Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Fire Alarm System</h3>
+<p>Installation & maintenance of fire alarm systems.</p>
+</div>
+
+<div class="card">
+<h3>Fire Extinguisher</h3>
+<p>Supply & refilling of all types of extinguishers.</p>
+</div>
+
+<div class="card">
+<h3>Fire Sprinkler System</h3>
+<p>Automatic sprinkler system installation.</p>
+</div>
+
+<div class="card">
+<h3>Fire Hydrant System</h3>
+<p>Complete hydrant pipeline & pump setup.</p>
+</div>
+
+<div class="card">
+<h3>Gas Suppression System</h3>
+<p>Gas based fire safety systems for server rooms.</p>
+</div>
+
+</div>
+</div>
+
+<div class="projects" id="projects">
+<h2>Projects Completed</h2>
+<p>We have successfully completed projects in factories, hospitals, schools and commercial buildings.</p>
+</div>
+
+<div class="contact" id="contact">
+<h2>Contact Us</h2>
+<p>📞 9315670352</p>
+<p>📧 fmfiresafetysolutions@gmail.com</p>
+<p>📍 Faridabad, Haryana</p>
+</div>
+
+<footer>
+© 2026 FM Fire Safety Solution
+</footer>
+
+<a href="https://wa.me/919315670352" class="whatsapp">💬</a>
+
+</body>
+</html>
